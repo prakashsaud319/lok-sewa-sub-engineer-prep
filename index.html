@@ -18,7 +18,8 @@
   :root{ --bg:#0B141F; --surface:#13202F; --surface2:#1A2E42; --ink:#EAF1F7; --muted:#9AB0C2; --line:#24384E; --blue:#5B9BFF; --blue2:#7AB0FF; --crimson:#FF4D6A; --teal:#2DD4BF; --card-shadow:0 8px 28px rgba(0,0,0,.35); }
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+#sec-home,#sec-formulas,#sec-practice,#sec-mock,#sec-syllabus,#practiceArea,#mockArea{scroll-margin-top:84px}
+@media(max-width:760px){#sec-home,#sec-formulas,#sec-practice,#sec-mock,#sec-syllabus,#practiceArea,#mockArea{scroll-margin-top:196px}}
 body{margin:0;font-family:"Hind",system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));line-height:1.55}
 a{color:var(--blue2)}
 button,input,select{font:inherit}
@@ -388,7 +389,7 @@ let sessionAttempted=0, sessionCorrect=0;
 const subjName=id=> (SUBJECTS.find(s=>s.id===id)||{}).name||id;
 const subjIcon=id=> (SUBJECTS.find(s=>s.id===id)||{}).icon||'📘';
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.remove('hidden');setTimeout(()=>t.classList.add('hidden'),2200)}
-function go(id){document.getElementById('sec-'+id).scrollIntoView({behavior:'smooth',block:'start'});document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id))}
+function go(id){document.getElementById('sec-'+id).scrollIntoView({behavior:'auto',block:'start'});document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id))}
 document.querySelectorAll('[data-nav]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.nav)));
 
 // Daily formula (rotates by day of year)
@@ -428,7 +429,7 @@ function startQuiz(mode){
  document.getElementById(mode==='practice'?'practiceSetup':'mockSetup').classList.add('hidden');
  const area=document.getElementById(mode==='practice'?'practiceArea':'mockArea');area.classList.remove('hidden');
  if(quiz.timeLeft!==null){clearInterval(timerInt);timerInt=setInterval(()=>{quiz.timeLeft--;renderQuiz();if(quiz.timeLeft<=0){clearInterval(timerInt);finishQuiz(true)}},1000)}
- renderQuiz();area.scrollIntoView({behavior:'smooth',block:'center'});
+ renderQuiz();document.getElementById('sec-'+mode).scrollIntoView({behavior:'auto',block:'start'});
 }
 function renderQuiz(){
  if(!quiz)return;const area=document.getElementById(quiz.mode==='practice'?'practiceArea':'mockArea');const q=quiz.qs[quiz.i];const pct=Math.round(quiz.i/quiz.qs.length*100);
@@ -461,7 +462,7 @@ function finishQuiz(auto){
  const review=quiz.qs.map((q,i)=>`<div class="explain" style="margin-top:8px"><b>Q${i+1}. ${q.q}</b><br>Your answer: ${quiz.answers[i]===undefined?'— not attempted —':'ABCD'[quiz.answers[i]]+'. '+q.o[quiz.answers[i]]} ${quiz.answers[i]===q.a?'✅':'❌'}<br><span style="color:var(--muted)">Correct: <b>${'ABCD'[q.a]}. ${q.o[q.a]}</b> — ${q.e}</span></div>`).join('');
  const area=document.getElementById(mode==='practice'?'practiceArea':'mockArea');
  area.innerHTML=`<div class="score-big">${score}<span style="font-size:24px;color:var(--muted)"> / ${total}</span></div><p style="text-align:center;font-weight:800;font-size:18px">${pct>=80?'🏆 Excellent — exam ready level!':pct>=60?'🎉 Good! Keep revising weak topics.':pct>=40?'💪 Fair — go back to the formula bank for this subject.':'📚 Keep going — start with formulas, then retry.'}</p>${mode==='mock'?`<p style="text-align:center;color:var(--muted)">Wrong answers: ${quiz.qs.filter((q,i)=>quiz.answers[i]!==undefined&&quiz.answers[i]!==q.a).length} • Negative marking (−20%): −${quiz.neg} • <b>Net score: ${(score-parseFloat(quiz.neg)).toFixed(1)} / ${total}</b>${auto?' • ⏰ Time expired — auto-submitted':''}</p>`:''}<p style="text-align:center;color:var(--muted)">Weakest subject in this test: <b>${subjName(weak[0])}</b> (${weak[1].c}/${weak[1].t}) — <a href="#sec-formulas" onclick="pickSubject('${weak[0]}');return false;">revise its formulas →</a></p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0"><button class="btn btn-blue" onclick="startQuiz('${mode}')">↻ Try Again</button><button class="btn btn-outline" onclick="quitQuiz()">Back to Setup</button></div><h3 style="font-size:19px;margin-top:18px">Full review — every answer explained</h3>${review}`;
- quiz=null;window.scrollTo({top:area.offsetTop-80,behavior:'smooth'});
+ quiz=null;area.scrollIntoView({behavior:'auto',block:'start'});
 }
 </script>
 </body>
