@@ -1,6 +1,6 @@
-# Lok Seva Sub-Engineer Exam Prep
+# Lok Sewa Sub-Engineer Exam Prep
 
-A study app for Nepali students preparing for the **Lok Seva (Public Service Commission) Sub-Engineer** and **Civil Engineering Assistant / Assistant Sub-Engineer** examinations — practice MCQs with answers and explanations, a formula & equation bank, and a timed mock test. Built by **Prakash Saud**, B.Arch. student (3rd semester), Far Western University, School of Engineering, Mahendranagar, Nepal.
+A study app for Nepali students preparing for the **Lok Sewa (Public Service Commission) Sub-Engineer** and **Civil Engineering Assistant / Assistant Sub-Engineer** examinations — practice MCQs with answers and explanations, a formula & equation bank, and a timed mock test. Built by **Prakash Saud**, B.Arch. student (3rd semester), Far Western University, School of Engineering, Mahendranagar, Nepal.
 
 **Live app:** open `index.html` in any browser — no server or build step needed.
 
