@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>Lok Seva Sub-Engineer Exam Prep — Civil Engineering PSC Nepal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Hind:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F5; --surface:#FFFFFF; --surface2:#E6EDF2; --ink:#101E2C; --muted:#5A6B7C; --line:#D6DEE6;
+  --blue:#003893; --blue2:#0B4FBE; --crimson:#C8102E; --crimson2:#9E0B24; --teal:#0E7A6B; --amber:#D97706; --green:#15803D;
+  --card-shadow:0 8px 28px rgba(16,30,44,.08); --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0B141F; --surface:#13202F; --surface2:#1A2E42; --ink:#EAF1F7; --muted:#9AB0C2; --line:#24384E; --blue:#5B9BFF; --blue2:#7AB0FF; --crimson:#FF4D6A; --teal:#2DD4BF; --card-shadow:0 8px 28px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hind",system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));line-height:1.55}
+a{color:var(--blue2)}
+button,input,select{font:inherit}
+button,[role="button"],select,input{ min-height:44px }
+h1,h2,h3{font-family:"Archivo",sans-serif;line-height:.95;letter-spacing:-.02em;margin:0}
+.mono{font-family:"JetBrains Mono",monospace}
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Archivo";font-weight:900;font-size:15px;line-height:1}
+.logo-mark{width:40px;height:40px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:20px;flex-shrink:0}
+.logo small{display:block;font-family:"Hind";font-weight:600;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.nav button{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 14px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer}
+.nav button.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 48px}
+.hero{margin:18px 0 18px;background:var(--ink);color:#fff;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1.25fr .75fr}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.hero-left{padding:28px 26px 24px}
+.hero-left .flag{display:flex;gap:6px;margin-bottom:16px}
+.flag i{display:block;height:6px;border-radius:999px}
+.flag i:nth-child(1){width:54px;background:#FF4D6A}.flag i:nth-child(2){width:34px;background:#5B9BFF}.flag i:nth-child(3){width:20px;background:#FFC24B}
+.hero h1{font-size:clamp(36px,6vw,64px);color:#fff}
+.hero h1 span{color:#FFC24B}
+.hero p{color:#CBDCEB;font-size:17px;max-width:560px;margin:14px 0 0}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{border:none;cursor:pointer;border-radius:999px;padding:12px 18px;font-weight:800;font-size:15px;display:inline-flex;align-items:center;gap:8px;justify-content:center;text-decoration:none}
+.btn-gold{background:#FFC24B;color:#101E2C}.btn-white{background:#fff;color:#101E2C}.btn-outline{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.btn-blue{background:var(--blue);color:#fff}.btn-crimson{background:var(--crimson);color:#fff}
+.hero-right{background:#0F2A52;padding:22px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+@media(prefers-color-scheme:dark){.hero-right{background:#162E4A}}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 16px;color:#fff}
+.stat b{font-family:"Archivo";font-size:28px;display:block;line-height:1}
+.stat span{color:#BFD2E6;font-size:13px;font-weight:600}
+.daily{background:#FFF7DB;color:#3A2E00;border-radius:14px;padding:14px 16px}
+.daily b{font-family:"Archivo";font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.daily .f{font-family:"JetBrains Mono";font-weight:700;font-size:16px;margin:6px 0}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+@media(max-width:760px){.stats-row{grid-template-columns:1fr 1fr}}
+.mini{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--card-shadow)}
+.mini b{font-family:"Archivo";font-size:26px;display:block}
+.mini span{color:var(--muted);font-size:13px;font-weight:600}
+.section{margin-top:28px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.section-head h2{font-size:clamp(26px,4vw,38px)}
+.section-head p{color:var(--muted);margin:6px 0 0;max-width:640px}
+.subjects{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:900px){.subjects{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.subjects{grid-template-columns:1fr}}
+.subj{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;cursor:pointer;text-align:left;width:100%;box-shadow:var(--card-shadow)}
+.subj:hover{border-color:var(--blue)}
+.subj .icon{font-size:26px;margin-bottom:8px}
+.subj h3{font-size:19px;margin-bottom:6px}
+.subj p{color:var(--muted);font-size:14px;margin:0}
+.subj-meta{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.pill{font-size:12px;font-weight:800;padding:5px 9px;border-radius:999px;background:var(--surface2);color:var(--ink)}
+.pill.blue{background:#DBEAFE;color:#1E40AF}.pill.red{background:#FEE2E2;color:#991B1B}
+@media(prefers-color-scheme:dark){.pill.blue{background:#1E3A5F;color:#BFDBFE}.pill.red{background:#4A1A22;color:#FECACA}}
+.toolbar{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;gap:12px;box-shadow:var(--card-shadow)}
+.search{display:flex;gap:8px}
+.search input{flex:1;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:12px 14px;min-width:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 13px;font-weight:700;font-size:13px;cursor:pointer;min-height:38px}
+.chip.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+.formula-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+@media(max-width:760px){.formula-grid{grid-template-columns:1fr}}
+.fcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--card-shadow)}
+.fcard-top{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.fcard h3{font-size:18px;font-family:"Hind";letter-spacing:0;font-weight:800;line-height:1.25}
+.formula-box{background:var(--surface2);border-radius:12px;padding:14px;margin:12px 0;font-family:"JetBrains Mono";font-weight:700;font-size:15px;overflow-wrap:anywhere;line-height:1.5}
+.fcard p{font-size:14px;color:var(--muted);margin:6px 0}
+.fcard p b{color:var(--ink)}
+.example{background:#ECFDF5;border:1px solid #A7F3D0;border-radius:12px;padding:11px 12px;font-size:13.5px;color:#064E3B;margin-top:10px}
+@media(prefers-color-scheme:dark){.example{background:#0B2E25;border-color:#134E3A;color:#A7F3D0}}
+.bookmark{background:var(--surface2);border:none;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:18px;flex-shrink:0}
+.quiz-shell{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--card-shadow)}
+.quiz-setup{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}
+@media(max-width:700px){.quiz-setup{grid-template-columns:1fr}}
+label{font-weight:700;font-size:13px;display:block;margin-bottom:6px}
+select{width:100%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:11px}
+.progress{height:10px;background:var(--surface2);border-radius:999px;overflow:hidden;margin:14px 0}
+.progress i{display:block;height:100%;background:var(--teal);transition:width .3s}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--line);color:var(--ink);border-radius:14px;padding:14px 16px;margin:8px 0;cursor:pointer;font-weight:600}
+.opt.correct{background:#DCFCE7;border-color:#22C55E;color:#14532D}
+.opt.wrong{background:#FEE2E2;border-color:#EF4444;color:#7F1D1D}
+.opt:disabled{opacity:1;cursor:default}
+.explain{background:var(--surface2);border-radius:12px;padding:13px 14px;font-size:14.5px;margin-top:12px}
+.timer{font-family:"JetBrains Mono";font-weight:800;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:999px}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:760px){.plan{grid-template-columns:1fr}}
+.plan-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.plan-card h3{font-size:18px;margin-bottom:8px}
+.plan-card ul{margin:8px 0 0 18px;padding:0;color:var(--muted);font-size:14.5px}
+.table-wrap{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.syll-row{display:grid;grid-template-columns:1.3fr .6fr 1.6fr;gap:0;border-bottom:1px solid var(--line)}
+.syll-row:last-child{border-bottom:none}
+.syll-row div{padding:13px 14px;font-size:14.5px}
+.syll-row.head{background:var(--surface2);font-weight:800}
+@media(max-width:640px){.syll-row{grid-template-columns:1fr}.syll-row div{padding:8px 14px}.syll-row.head{display:none}}
+.hidden{display:none!important}
+.score-big{font-family:"Archivo";font-size:56px;line-height:1;text-align:center}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:28px 10px 10px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:999px;font-weight:700;z-index:50;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<div class="logo"><div class="logo-mark">🏗️</div><div>LOK SEVA PREP<small>Sub-Engineer • Civil • Nepal PSC</small></div></div>
+<nav class="nav" aria-label="Main">
+<button class="active" data-nav="home">Home</button>
+<button data-nav="formulas">Formulas</button>
+<button data-nav="practice">Practice MCQ</button>
+<button data-nav="mock">Mock Test</button>
+<button data-nav="syllabus">Syllabus & Plan</button>
+</nav></div></header>
+
+<div class="wrap">
+<!-- HERO -->
+<section class="hero" id="sec-home">
+<div class="hero-left">
+<div class="flag"><i></i><i></i><i></i></div>
+<h1>Your Lok Seva<br><span>Sub-Engineer</span><br>dream, daily.</h1>
+<p>लोक सेवा आयोगको तयारी अब सजिलो — topic-wise formulas, solved examples and real-pattern MCQs for Civil Sub-Engineer &amp; Assistant Sub-Engineer (सहायक उप-इन्जिनियर). Built for students from Mahendranagar to Kathmandu.</p>
+<div class="hero-actions">
+<button class="btn btn-gold" onclick="go('practice')">▶ Start Practice — 60 MCQs</button>
+<button class="btn btn-white" onclick="go('formulas')">∑ Explore 64 Formulas</button>
+</div>
+<p style="font-size:13px;margin-top:14px">No sign-up. Works offline in this page. Bookmark formulas, take a timed mock, and track your weak subjects.</p>
+</div>
+<div class="hero-right">
+<div class="stat"><b>64</b><span>Core formulas with variables + solved examples</span></div>
+<div class="stat"><b>60</b><span>MCQs with answer + explanation, 10 subjects</span></div>
+<div class="daily"><b>✦ Formula of the Day</b><div class="f" id="dailyFormula">Q = A × V</div><div id="dailyText" style="font-size:13.5px;font-weight:600">Continuity equation — the most repeated hydraulics formula in PSC papers.</div></div>
+</div>
+</section>
+
+<div class="stats-row">
+<div class="mini"><b>10</b><span>Subjects — full PSC civil syllabus</span></div>
+<div class="mini"><b id="statBookmarks">0</b><span>Formulas you bookmarked ★</span></div>
+<div class="mini"><b id="statAttempted">0</b><span>MCQs attempted in this session</span></div>
+<div class="mini"><b id="statAccuracy">—</b><span>Your accuracy in this session</span></div>
+</div>
+
+<!-- SUBJECTS -->
+<section class="section">
+<div class="section-head"><div><h2>Choose your subject</h2><p>Tap a subject to jump straight to its formulas and practice questions. Every subject follows the PSC Nepal Sub-Engineer syllabus structure.</p></div></div>
+<div class="subjects" id="subjectGrid"></div>
+</section>
+
+<!-- FORMULAS -->
+<section class="section" id="sec-formulas">
+<div class="section-head"><div><h2>Formula & Equation Bank</h2><p>Search any equation — “Manning”, “bending”, “consolidation”, “duty” — and get the formula, what each symbol means, and a Lok Seva-style solved example.</p></div><button class="btn btn-outline" onclick="showBookmarked()">★ Show bookmarked only</button></div>
+<div class="toolbar">
+<div class="search"><input id="formulaSearch" type="search" placeholder="🔍 Search formulas… e.g. discharge, slope, cement, bearing capacity" oninput="renderFormulas()"><button class="btn btn-blue" onclick="renderFormulas()">Search</button></div>
+<div class="chips" id="formulaChips"></div>
+<div style="font-size:13px;color:var(--muted);font-weight:700" id="formulaCount"></div>
+</div>
+<div class="formula-grid" id="formulaGrid"></div>
+</section>
+
+<!-- PRACTICE -->
+<section class="section" id="sec-practice">
+<div class="section-head"><div><h2>Practice MCQ — learn as you go</h2><p>Instant answer + explanation after every question. Best for daily revision.</p></div></div>
+<div class="quiz-shell">
+<div class="quiz-setup" id="practiceSetup">
+<div><label for="pSubject">Subject</label><select id="pSubject"></select></div>
+<div><label for="pCount">Questions</label><select id="pCount"><option value="10">10 questions</option><option value="20">20 questions</option><option value="999">All questions</option></select></div>
+<button class="btn btn-crimson" onclick="startQuiz('practice')">Start Practice →</button>
+</div>
+<div id="practiceArea" class="hidden"></div>
+</div>
+</section>
+
+<!-- MOCK -->
+<section class="section" id="sec-mock">
+<div class="section-head"><div><h2>Timed Mock Test — exam hall feel</h2><p>25 mixed questions • 30 minutes • No hints until you submit. Negative marking shown in result: −20% per wrong answer, like PSC objective papers — always verify the latest PSC notice for the current rule.</p></div></div>
+<div class="quiz-shell">
+<div id="mockSetup"><p style="color:var(--muted);margin-top:0">Mixed from all 10 subjects, shuffled every time. Keep a rough copy beside you — just like the real exam.</p><button class="btn btn-blue" onclick="startQuiz('mock')">⏱ Start 25-Question Mock Test</button></div>
+<div id="mockArea" class="hidden"></div>
+</div>
+</section>
+
+<!-- SYLLABUS -->
+<section class="section" id="sec-syllabus">
+<div class="section-head"><div><h2>Syllabus map & 90-day plan</h2><p>Use this as your checklist. For the official, latest syllabus and vacancy notice, always confirm on the Public Service Commission (Lok Seva Aayog) notice / psc.gov.np before applying.</p></div></div>
+<div class="table-wrap" id="syllabusTable"></div>
+<h3 style="font-size:22px;margin:22px 0 12px">90-day study plan that actually fits a student’s day</h3>
+<div class="plan">
+<div class="plan-card"><h3>Days 1–30 • Build base</h3><ul><li>Surveying + Estimation daily — highest scoring, most formula-based</li><li>1 formula subject per day, 10 MCQs at night</li><li>Make your own handwritten formula sheet</li></ul></div>
+<div class="plan-card"><h3>Days 31–60 • Go deep</h3><ul><li>RCC, Soil, Hydraulics &amp; SOM — solve numericals, not just theory</li><li>20 MCQs/day + one weekly mock in this app</li><li>Revise bookmarked ★ formulas every Sunday</li></ul></div>
+<div class="plan-card"><h3>Days 61–90 • Exam mode</h3><ul><li>Full mock every alternate day, analyse weak subjects</li><li>Water Supply, Irrigation &amp; Highway short notes revision</li><li>Past-paper pattern: definitions, units &amp; code values (IS / NBC)</li></ul></div>
+</div>
+<div class="quiz-shell" style="margin-top:14px"><h3 style="font-size:20px;margin-bottom:8px">Exam-day checklist for Sub-Engineer candidates</h3><p style="color:var(--muted);margin:0">Admit card + citizenship copy • Black pen as instructed in the notice • Reach centre 30 min early • In MCQ: attempt easy theory first, then numericals • Never leave a formula question — write units, most PSC numericals are unit-based traps (mm vs m, litres vs m³, % slope vs degree).</p></div>
+</section>
+
+<footer>Built for Lok Seva aspirants across Nepal 🇳🇵 • Formulas & questions are for practice — verify code values with the latest Nepal Building Code (NBC), Department standards and the official PSC syllabus. &nbsp;•&nbsp; Practice daily: <b>“अभ्यासले नै सफलता ल्याउँछ।”</b></footer>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script>
+const SUBJECTS=[
+{id:"surveying",icon:"🧭",name:"Surveying",desc:"Levelling, chain & compass, theodolite, contour, curves and total station basics."},
+{id:"estimation",icon:"🧮",name:"Estimation & Costing",desc:"BOQ, rate analysis, cement-sand-aggregate, brickwork, plaster and earthwork."},
+{id:"building",icon:"🏠",name:"Building Construction",desc:"Foundation, brickwork, RCC components, flooring, roofing, NBC & building bye-laws."},
+{id:"hydraulics",icon:"💧",name:"Hydraulics & Hydrology",desc:"Continuity, Bernoulli, Manning, Chezy, orifice, rainfall, runoff and discharge."},
+{id:"som",icon:"🏗️",name:"Strength of Materials",desc:"Stress-strain, bending, shear, torsion, deflection, columns and beams."},
+{id:"rcc",icon:"🧱",name:"RCC & Steel Design",desc:"Working stress & limit state, beams, slabs, columns, footing and steel sections."},
+{id:"soil",icon:"⛰️",name:"Soil Mechanics",desc:"Index properties, compaction, consolidation, bearing capacity and earth pressure."},
+{id:"transport",icon:"🛣️",name:"Transportation",desc:"Highway geometry, pavement, traffic, sight distance, gradient and curves."},
+{id:"irrigation",icon:"🌾",name:"Irrigation Engineering",desc:"Duty-delta, canals, Kennedy & Lacey, cross-drainage and waterlogging."},
+{id:"water",icon:"🚰",name:"Water Supply & Sanitation",desc:"Demand, population forecast, pipe flow, treatment, sewer and septic tank."}
+];
+const FORMULAS=[
+ // Surveying
+ {s:"surveying",t:"Reduced Level — Height of Instrument Method",f:"HI = RL of BM + BS  •  RL = HI − FS / IS",v:"HI = Height of Instrument, BS = Back Sight, FS = Fore Sight, IS = Intermediate Sight",e:"BM RL = 100.000 m, BS = 1.250 → HI = 101.250. FS = 0.850 → RL = 101.250 − 0.850 = 100.400 m.",tip:"Check: ΣBS − ΣFS = Last RL − First RL"},
+ {s:"surveying",t:"Rise & Fall Method",f:"Rise/Fall = Previous reading − Next reading  •  RL = Previous RL + Rise (− Fall)",v:"Positive difference = Rise, Negative = Fall",e:"BS 1.200, next IS 0.900 → Rise = 0.300 m. RL rises by 0.300 m.",tip:"Check: ΣBS−ΣFS = ΣRise−ΣFall = Last RL − First RL"},
+ {s:"surveying",t:"Slope Correction (Chain Survey)",f:"Correction = − L·h² / (2L) ≈ − h² / (2L)  •  True length = Measured − Correction",v:"L = measured length, h = difference in elevation between ends",e:"L=30 m, h=1.5 m → correction = 2.25/60 = 0.0375 m. True = 29.9625 m.",tip:"Slope correction is always negative (subtractive)."},
+ {s:"surveying",t:"Curvature & Refraction Correction",f:"Combined correction = − 0.0673 × d²  (metres, d in km)",v:"d = distance in kilometres",e:"d = 2 km → correction = −0.0673×4 = −0.269 m on staff reading / RL.",tip:"Curvature alone: −0.0785d²; refraction: +0.0112d²"},
+ {s:"surveying",t:"Contour Interval & Horizontal Equivalent",f:"Horizontal Equivalent = Contour Interval / Slope",v:"Slope expressed as a ratio (e.g. 1 in 50)",e:"CI = 2 m, slope 1 in 50 → HE = 2×50 = 100 m on ground.",tip:"Closer contours = steeper slope."},
+ {s:"surveying",t:"Area by Trapezoidal Rule",f:"A = d/2 × [ (O₁+Oₙ) + 2(O₂+O₃+…+Oₙ₋₁) ]",v:"d = common distance, O = ordinates / offsets",e:"d=10, offsets 2,4,5,3 → A=5×[(2+3)+2(4+5)]=5×23=115 m².",tip:"Simpson's rule needs odd number of ordinates."},
+ {s:"surveying",t:"Simpson's Rule for Area / Volume",f:"A = d/3 × [ (first+last) + 4(even ordinates) + 2(odd ordinates) ]",v:"d = interval, ordinates numbered from 1",e:"Most accurate for parabolic / curved boundaries.",tip:"Also used for earthwork volume from cross-sections."},
+ // Estimation
+ {s:"estimation",t:"Dry Volume of Concrete & Mortar",f:"Dry Volume = Wet Volume × 1.54",v:"1.54 = dry volume factor (voids + shrinkage)",e:"Wet volume 10 m³ → Dry volume = 15.4 m³ before splitting by mix ratio.",tip:"For mortar, factor often taken 1.30–1.33 for wet-to-dry in some notes — PSC usually expects 1.54 for concrete."},
+ {s:"estimation",t:"Cement Bags in Concrete (Mix Ratio)",f:"Cement volume = (Cement part / Total parts) × Dry Volume  •  Bags = Cement vol × 1440 / 50",v:"1440 kg/m³ = density of cement, 1 bag = 50 kg = 0.035 m³",e:"M15 (1:2:4), 10 m³ wet: dry=15.4, cement=15.4×1/7=2.2 m³ → 2.2/0.035 ≈ 63 bags.",tip:"1 m³ cement ≈ 28.8 bags ≈ 1440 kg."},
+ {s:"estimation",t:"Number of Bricks in Brickwork",f:"No. of bricks = Brickwork volume / Volume of 1 brick with mortar",v:"Standard brick with mortar: 200×100×100 mm = 0.002 m³ → 500 bricks per m³",e:"10 m³ wall → 10 / 0.002 = 5,000 bricks (add 5% wastage in estimate).",tip:"Nominal brick 19×9×9 cm; with 10 mm mortar joint = 20×10×10 cm."},
+ {s:"estimation",t:"Earthwork — Mid-Sectional Area Method",f:"V = L × (A₁ + A₂) / 2  •  A = (B + n·d) × d  (trapezoidal section)",v:"B = formation width, d = depth, n = side slope (H:1V), L = length",e:"B=5 m, d=1 m, slope 1.5:1 → A=(5+1.5)×1=6.5 m².",tip:"Prismoidal formula is more accurate than trapezoidal."},
+ {s:"estimation",t:"Plaster & Painting Quantity",f:"Plaster Qty = Wall Area − Openings  •  Mortar (wet) = Area × Thickness",v:"Standard plaster thickness: 12 mm internal, 15–20 mm external",e:"Wall 4×3=12 m², door 2 m² → plaster = 10 m². Mortar wet = 10×0.012=0.12 m³.",tip:"Deduction: no deduction for openings <0.5 m² (as per norms in many estimates)."},
+ {s:"estimation",t:"Steel Weight from Bar Diameter",f:"Weight (kg/m) = D² / 162  •  Total = Weight × Length",v:"D = bar diameter in mm",e:"16 mm bar: 256/162 = 1.58 kg/m. 10 m length = 15.8 kg.",tip:"8 mm=0.395, 10 mm=0.617, 12 mm=0.888, 20 mm=2.47 kg/m — memorise these."},
+ {s:"estimation",t:"Rate Analysis — Overhead & Profit",f:"Total Rate = Material + Labour + Equipment + 15% Overhead & Contractor Profit (typical norm)",v:"As per District Rate / DoLIDAR norms — % varies by norm; PSC questions often use 15%",e:"Base cost NPR 1,000 → rate = 1,000 × 1.15 = NPR 1,150 before VAT (13%).",tip:"Always check whether VAT is included or extra in the question."},
+ // Building
+ {s:"building",t:"Safe Bearing & Foundation Depth (Rankine)",f:"Minimum depth Df = (p / w) × [(1 − sinφ)/(1 + sinφ)]²",v:"p = safe bearing capacity, w = unit weight of soil, φ = angle of repose",e:"Used for shallow foundation depth estimation in theory questions.",tip:"Minimum foundation depth in Nepal practice commonly ≥ 0.9–1.0 m below GL for load-bearing walls — check NBC."},
+ {s:"building",t:"Stair Design Rule",f:"2R + T = 600 to 640 mm  •  R × T ≈ 400–450 cm² (approx thumb rules)",v:"R = riser (150–175 mm residential), T = tread (250–300 mm)",e:"R=160, T=280 → 2×160+280=600 ✓ Comfortable stair.",tip:"Maximum riser for public buildings is smaller than residential — read the question carefully."},
+ {s:"building",t:"DPC & Plinth Basics",f:"DPC thickness: 25–40 mm of 1:1.5:3 concrete (typical) at plinth level",v:"DPC = Damp Proof Course, prevents rising moisture",e:"Theory favourite: DPC is provided at plinth level, not at floor level.",tip:"Bitumen, mastic asphalt & cement concrete are DPC materials."},
+ {s:"building",t:"Brickwork — Frog & Size",f:"Standard brick: 190 × 90 × 90 mm  •  Frog: 100 × 40 × 10 mm (approx)",v:"Frog holds mortar key and carries maker's mark",e:"PSC trap: modular vs traditional brick sizes differ — Nepal standard brick often 230×110×57 mm in local kilns; exam key usually uses 19×9×9 cm.",tip:"First-class brick water absorption ≤ 20% (often 15–20% in keys)."},
+ // Hydraulics
+ {s:"hydraulics",t:"Continuity Equation",f:"Q = A₁V₁ = A₂V₂ = Constant",v:"Q = discharge (m³/s), A = cross-section area, V = velocity",e:"A₁=2 m², V₁=3 m/s → Q=6 m³/s. If A₂=1.5 m², V₂=4 m/s.",tip:"Most repeated hydraulics formula in PSC — incompressible flow."},
+ {s:"hydraulics",t:"Bernoulli's Equation",f:"p/w + v²/2g + z = Constant  (Total Head)",v:"p/w = pressure head, v²/2g = velocity head, z = datum head",e:"If velocity rises, pressure head falls (Venturimeter principle).",tip:"Applies to steady, incompressible, non-viscous flow along a streamline."},
+ {s:"hydraulics",t:"Manning's Equation ⭐",f:"V = (1/n) × R^(2/3) × S^(1/2)  •  Q = A × V",v:"n = roughness coefficient, R = hydraulic radius = A/P, S = bed slope",e:"Rectangular canal 3×1 m: A=3, P=5, R=0.6, n=0.02, S=0.001 → V≈1.12 m/s, Q≈3.37 m³/s.",tip:"Prakash's verified canal case: Q = 5.530 m³/s — Manning is a PSC & interview favourite."},
+ {s:"hydraulics",t:"Chezy's Formula",f:"V = C × √(R × S)",v:"C = Chezy's constant, R = hydraulic radius, S = slope",e:"R=1 m, S=1/1000, C=50 → V=50×√0.001≈1.58 m/s.",tip:"Chezy is older than Manning — both give mean velocity."},
+ {s:"hydraulics",t:"Discharge over Rectangular Weir",f:"Q = (2/3) × Cd × b × √(2g) × H^(3/2)",v:"b = weir length, H = head over crest, Cd ≈ 0.62",e:"b=2 m, H=0.5 m → Q ≈ (2/3)(0.62)(2)(4.43)(0.354) ≈ 1.30 m³/s.",tip:"Triangular (V-notch) weir: Q ∝ H^(5/2) — more accurate for small flows."},
+ {s:"hydraulics",t:"V-Notch Weir",f:"Q = (8/15) × Cd × √(2g) × tan(θ/2) × H^(5/2)",v:"θ = notch angle (90° is standard)",e:"For 90° notch, tan(45°)=1, formula simplifies greatly.",tip:"V-notch is preferred for measuring small & variable discharge."},
+ {s:"hydraulics",t:"Orifice Discharge",f:"Q = Cd × a × √(2gH)",v:"a = orifice area, H = head, Cd ≈ 0.60–0.62",e:"a=0.01 m², H=4 m → Q=0.62×0.01×√78.48≈0.055 m³/s.",tip:"Cd = Cc × Cv (contraction × velocity coefficients)."},
+ {s:"hydraulics",t:"Froude Number & Flow Type",f:"Fr = V / √(g × D)  •  Fr<1 Subcritical, =1 Critical, >1 Supercritical",v:"D = hydraulic depth = A / top width",e:"V=1 m/s, D=1 m → Fr=0.32 → subcritical, tranquil flow.",tip:"Hydraulic jump occurs from supercritical to subcritical."},
+ {s:"hydraulics",t:"Rational Formula for Runoff",f:"Q = C × I × A / 360  (Q in m³/s, I in mm/hr, A in hectares)",v:"C = runoff coefficient, I = rainfall intensity, A = catchment area",e:"C=0.5, I=50 mm/hr, A=36 ha → Q=0.5×50×36/360=2.5 m³/s.",tip:"Unit trap: 360 factor only for mm/hr + hectares + m³/s."},
+ {s:"hydraulics",t:"Hydrostatic Force on Plane Surface",f:"F = w × A × h̄  •  Centre of pressure = h̄ + (Ig·sin²θ)/(A·h̄)",v:"w = unit weight of water (9.81 kN/m³), h̄ = depth of centroid",e:"Gate 2×2 m, centroid 3 m deep → F=9.81×4×3=117.7 kN.",tip:"Centre of pressure is always below centroid."},
+ // SOM
+ {s:"som",t:"Stress, Strain & Young's Modulus",f:"σ = P/A  •  ε = δL/L  •  E = σ/ε",v:"σ stress (N/mm² = MPa), P load, A area",e:"P=100 kN, A=1000 mm² → σ=100 MPa. Steel E=200 GPa.",tip:"E steel = 2×10⁵ MPa, concrete ≈ 5000√fck (IS code)."},
+ {s:"som",t:"Bending Stress Formula",f:"M/I = σ/y = E/R  •  σmax = M × ymax / I",v:"M = bending moment, I = moment of inertia, y = distance from neutral axis",e:"Rectangular section I = b·d³/12 — most used I formula.",tip:"Section modulus Z = I/ymax, σ = M/Z — faster in exams."},
+ {s:"som",t:"Moment of Inertia — Rectangle & Circle",f:"Rectangle: I = b·d³/12  •  Circle: I = π·D⁴/64",v:"About centroidal axis parallel to base",e:"b=200, d=400 → I=200×64×10⁶/12=1.067×10⁹ mm⁴.",tip:"Parallel axis theorem: I = Ig + A·h²"},
+ {s:"som",t:"Shear Stress in Beam",f:"τ = V·A·ȳ / (I·b)  •  τmax (rectangle) = 1.5 × τaverage",v:"V = shear force, ȳ = centroid of area above point",e:"Average shear = V/(b·d). Max at neutral axis for rectangle = 1.5× avg.",tip:"Shear stress is zero at top & bottom fibres, max at NA."},
+ {s:"som",t:"Torsion Formula",f:"T/J = τ/r = G·θ/L  •  J (solid shaft) = π·D⁴/32",v:"T = torque, J = polar moment of inertia, G = rigidity modulus",e:"Note J for circle = 2 × I (since J = Ix + Iy).",tip:"Power: P = 2πNT/60 (watts, N in rpm)."},
+ {s:"som",t:"Euler's Column Formula",f:"Pcr = π²·E·I / Le²  •  Le = K × L",v:"K: both ends pinned=1, fixed=0.5, one fixed one free=2, one fixed one pinned≈0.7",e:"Long columns fail by buckling, short columns by crushing.",tip:"Slenderness ratio λ = Le / rmin, r = √(I/A)."},
+ {s:"som",t:"Deflection — Simply Supported, Central Load",f:"δmax = P·L³ / (48·E·I)  •  UDL: δ = 5·w·L⁴ / (384·E·I)",v:"P central point load, w UDL per unit length",e:"Deflection ∝ L³ for point load, L⁴ for UDL — length is the trap.",tip:"Cantilever end load: δ = PL³/3EI (8× more than SSB for same P,L)."},
+ // RCC
+ {s:"rcc",t:"Modulus of Elasticity of Concrete (IS 456)",f:"Ec = 5000 × √fck  (MPa)",v:"fck = characteristic cube strength (M20 → fck=20)",e:"M20: Ec = 5000×√20 = 22,360 MPa ≈ 22.36 GPa.",tip:"Modular ratio m = 280/(3σcbc) in working stress method."},
+ {s:"rcc",t:"Limit State — Singly Reinforced Beam Mu",f:"Mu = 0.138 × fck × b × d²  (Fe415, balanced section)",v:"0.138 for Fe415, 0.149 for Fe250, 0.133 for Fe500",e:"M20, b=230, d=400 → Mu=0.138×20×230×160000≈101.6 kN·m.",tip:"If Mu required > balanced Mu → doubly reinforced beam."},
+ {s:"rcc",t:"Development Length",f:"Ld = φ × σs / (4 × τbd)",v:"φ = bar diameter, σs = stress in bar (0.87fy in LSM), τbd = bond stress",e:"Fe415, M20 (τbd=1.2, ×1.6 for deformed bars=1.92): Ld≈47φ approx — a classic MCQ answer ~48φ.",tip:"Deformed bars: τbd increased by 60%; compression bars by 25% extra."},
+ {s:"rcc",t:"Minimum Reinforcement — Slab & Beam",f:"Slab: Ast,min = 0.12% (HYSD) / 0.15% (mild steel) of gross area  •  Beam tension: Ast/(b·d) = 0.85/fy",v:"Gross area = b × overall depth D for slab",e:"150 mm slab, 1 m strip: Ast,min=0.12/100×1000×150=180 mm²/m.",tip:"Max spacing of main bars in slab ≤ 3d or 300 mm, whichever less."},
+ {s:"rcc",t:"Effective Span & Depth Control (IS 456)",f:"Basic L/d: Cantilever 7, Simply Supported 20, Continuous 26  (× modification factors)",v:"d = effective depth, for spans up to 10 m",e:"SSB span 4 m → basic d ≥ 4000/20 = 200 mm before factors.",tip:"Deflection control is why L/d is checked before strength in many designs."},
+ {s:"rcc",t:"Shear Reinforcement — Stirrup Spacing",f:"Sv = 0.87·fy·Asv·d / Vus  •  Max spacing = min(0.75d, 300 mm) for vertical stirrups",v:"Vus = shear to be resisted by stirrups = Vu − τc·b·d",e:"Minimum shear reinforcement: Asv/(b·Sv) ≥ 0.4/(0.87fy).",tip:"Nominal shear stress τv = Vu/(b·d) — compare with τc."},
+ {s:"rcc",t:"Short Column Axial Capacity (LSM)",f:"Pu = 0.4·fck·Ac + 0.67·fy·Asc",v:"Ac = concrete area, Asc = steel area (min 0.8%, max 6% — practical 4%)",e:"300×300, M20, 1% steel: Pu=0.4×20×89100+0.67×415×900≈963 kN.",tip:"Minimum eccentricity emin = max(L/500 + D/30, 20 mm)."},
+ // Soil
+ {s:"soil",t:"Void Ratio, Porosity & Relations",f:"e = Vv/Vs  •  n = Vv/V = e/(1+e)  •  e = w·G / Sr",v:"w = water content, G = specific gravity, Sr = degree of saturation",e:"e=0.6 → n=0.6/1.6=37.5%. Dry density γd = G·γw/(1+e).",tip:"γd = γ/(1+w) — the most used soil relation in MCQs."},
+ {s:"soil",t:"Dry Density & Compaction",f:"γd = γbulk / (1 + w)  •  Zero-air-void: γd = G·γw / (1 + w·G)",v:"OMC = optimum moisture content at MDD (maximum dry density)",e:"γ=19 kN/m³, w=15% → γd=19/1.15=16.52 kN/m³.",tip:"Proctor test: 2.6 kg rammer, 310 mm drop (standard); Modified: 4.89 kg, 450 mm."},
+ {s:"soil",t:"Terzaghi Bearing Capacity (Strip Footing)",f:"qu = c·Nc + q·Nq + 0.5·γ·B·Nγ",v:"Nc, Nq, Nγ = bearing capacity factors (depend on φ), q = γ·Df",e:"φ=0 (clay): Nc=5.7, Nq=1, Nγ=0 (Terzaghi).",tip:"For square footing: qu = 1.3cNc + qNq + 0.4γBNγ."},
+ {s:"soil",t:"Consolidation Settlement",f:"S = (H₀/(1+e₀)) × Cc × log₁₀[(σ₀+Δσ)/σ₀]",v:"Cc = compression index, H₀ = layer thickness, e₀ = initial void ratio",e:"Cc ≈ 0.009(LL−10) for undisturbed clay (empirical).",tip:"Coefficient of consolidation Cv = Tv·H²/t, Tv=π/4·U² for U<60%."},
+ {s:"soil",t:"Active Earth Pressure (Rankine)",f:"Ka = (1−sinφ)/(1+sinφ) = tan²(45°−φ/2)  •  Pa = ½·Ka·γ·H²",v:"Kp = 1/Ka (passive)",e:"φ=30° → Ka=(1−0.5)/(1+0.5)=1/3. A favourite direct MCQ.",tip:"At rest: K₀ = 1 − sinφ (Jaky)."},
+ {s:"soil",t:"Permeability — Darcy's Law",f:"v = k × i  •  Q = k·i·A  •  i = h/L",v:"k = coefficient of permeability, i = hydraulic gradient",e:"Sand k≈10⁻³–10⁻¹ cm/s, Clay k≈10⁻⁷ cm/s or less.",tip:"Constant head test for sand, falling head for clay."},
+ {s:"soil",t:"Liquidity & Plasticity Index",f:"PI = LL − PL  •  LI = (w − PL)/PI  •  CI = (LL − w)/PI",v:"LL liquid limit, PL plastic limit, w natural water content",e:"LL=50, PL=25 → PI=25. PI>17 = highly plastic (A-line: PI=0.73(LL−20)).",tip:"Shrinkage limit < PL < LL — order matters in MCQs."},
+ // Transport
+ {s:"transport",t:"Stopping Sight Distance (SSD)",f:"SSD = 0.278·V·t + V² / (254·f)  (V in kmph)",v:"t = reaction time 2.5 s, f = coefficient of friction (0.35–0.40)",e:"V=80 kmph, f=0.35 → SSD=0.278×80×2.5 + 6400/(254×0.35)=55.6+72=127.6 m.",tip:"Intermediate sight distance = 2 × SSD."},
+ {s:"transport",t:"Super-elevation",f:"e + f = V² / (127·R)  •  emax: 7% plain, 10% hilly (IRC)",v:"V kmph, R radius in m, f lateral friction 0.15",e:"V=80, R=400 → e+f=6400/(127×400)=0.126 → e≈0.07 (capped).",tip:"In Nepal hill roads, watch for mixed traffic & slow vehicles in theory Qs."},
+ {s:"transport",t:"Length of Transition Curve",f:"Ls = V³ / (C·R)  •  C = 80/(75+V)  (0.5–0.8 m/s³)",v:"V in m/s in this form — check units in the question",e:"Also Ls = e·N·(W+We) for super-elevation runoff method.",tip:"Shift = Ls²/(24R)."},
+ {s:"transport",t:"Pavement & Camber",f:"Camber: Bituminous 1 in 50 (2%), Concrete 1 in 60–72, Gravel 1 in 33–40, Earth 1 in 25–33",v:"Camber drains rainwater to sides",e:"Straight + parabolic combined shape is preferred for camber profile.",tip:"IRC widths: single lane 3.75 m, two lane 7.0 m, carriageway per lane 3.5 m."},
+ {s:"transport",t:"Gradient — Road",f:"Ruling gradient: Plain 1 in 30, Hilly 1 in 20  •  Limiting: Plain 1 in 20, Hilly 1 in 16.7 (IRC approx)",v:"Gradient = rise/run",e:"Exceptional gradient is steeper and allowed only for short stretches.",tip:"Grade compensation on curves: (30+R)/R %, max 75/R %."},
+ // Irrigation
+ {s:"irrigation",t:"Duty & Delta Relation ⭐",f:"D = 8.64 × B / Δ  •  D (ha/cumec), B = base period (days), Δ = total water depth (m)",v:"Duty = area irrigated per cumec of discharge",e:"B=120 days, Δ=1.2 m → D=8.64×120/1.2=864 ha/cumec.",tip:"864 is the magic PSC number — 8.64×100. Memorise this derivation."},
+ {s:"irrigation",t:"Kennedy's Silt Theory",f:"V₀ = 0.55 × m × D^0.64  •  Critical velocity ratio m ≈ 1 (standard channel)",v:"D = depth of water (m), V₀ = critical velocity",e:"D=2 m → V₀=0.55×1×2^0.64≈0.86 m/s.",tip:"Kennedy designed Upper Bari Doab Canal — silt grade & charge concept."},
+ {s:"irrigation",t:"Lacey's Silt Theory",f:"f = 1.76√(dmm)  •  V₀ = (Q·f²/140)^(1/6)  •  Regime slope S = f^(5/3) / (3340·Q^(1/6))",v:"f = silt factor, d = average particle size in mm",e:"Lacey channels are in 'regime' — neither silting nor scouring.",tip:"Regime perimeter P ≈ 4.75√Q."},
+ {s:"irrigation",t:"Crop Water Requirement",f:"CWR = ETc = Kc × ETo  •  IR = CWR − Effective Rainfall",v:"Kc = crop coefficient, ETo = reference evapotranspiration",e:"Kor water depth: rice ≈ 19 cm, wheat ≈ 13.5 cm (classic theory values).",tip:"Base period vs Kor period vs crop period — three different terms, favourite trap."},
+ {s:"irrigation",t:"Canal Losses & Efficiency",f:"Conveyance efficiency = (Water delivered to outlet / Water diverted at head) × 100%",v:"Losses: evaporation, seepage, absorption",e:"Lining reduces seepage loss — the main benefit tested in MCQs.",tip:"Outlet discharge factor & flexibility, proportionality, sensitivity are module terms."},
+ // Water
+ {s:"water",t:"Population Forecast — Geometric Increase",f:"Pn = P₀ × (1 + r/100)ⁿ",v:"r = growth rate % per decade/year (be consistent), n = number of periods",e:"P₀=50,000, r=2%/yr, n=20 → Pn=50,000×1.02²⁰≈74,297.",tip:"Arithmetic: Pn=P₀+n·x̄; Geometric gives highest forecast, Incremental is in between."},
+ {s:"water",t:"Water Demand & Design Period",f:"Design discharge = Per capita demand × Population  •  Peak factor ≈ 2.5–3 for distribution",v:"Nepal urban lpcd often designed around 112–135 lpcd in projects; PSC theory uses standard textbook values — read options",e:"Fire demand (Kuichling): Q = 3182√P litres/min, P in thousands.",tip:"Maximum daily demand = 1.8 × average daily demand (standard factor)."},
+ {s:"water",t:"Hazen-Williams Formula",f:"V = 0.85 × C × R^0.63 × S^0.54  (SI)",v:"C = coefficient (≈130 for new CI / DI pipes, lower when old)",e:"Used for pipe flow design — easier than Darcy-Weisbach for water supply.",tip:"Darcy-Weisbach head loss: hf = f·L·V²/(D·2g)."},
+ {s:"water",t:"Septic Tank Basics",f:"Capacity ≈ 100–130 litres per user (detention) + sludge storage  •  Detention period 24–48 hrs (theory range)",v:"Length : Width ≈ 2:1 to 4:1, depth 1–2 m typical",e:"Sewage is ~99.9% water + 0.1% solids — a one-line favourite MCQ.",tip:"BOD of domestic sewage ≈ 200–300 mg/L (medium strength ~250)."},
+ {s:"water",t:"Hardness & Water Quality",f:"Total hardness as CaCO₃ = 2.5×Ca (mg/L) + 4.1×Mg (mg/L)  (approx factors)",v:"WHO guideline hardness desirable < 200 mg/L as CaCO₃",e:"pH of drinking water: 6.5–8.5 (WHO / NDWQS Nepal guideline range).",tip:"Turbidity limit 5 NTU (10 in some conditions) — check NDWQS in theory notes."}
+];
+</script>
+<script>
+const MCQS=[
+{s:"surveying",q:"In levelling, the arithmetic check for Height of Instrument method is:",o:["ΣBS − ΣFS = Last RL − First RL","ΣRise − ΣFall = 0","ΣBS + ΣFS = Last RL","No check is possible"],a:0,e:"HI method check: ΣBS − ΣFS must equal Last RL − First RL. Rise & Fall method has the extra ΣRise − ΣFall check."},
+{s:"surveying",q:"Combined curvature and refraction correction for a distance of 1 km is approximately:",o:["−0.0673 m","−0.0785 m","+0.0673 m","−0.0112 m"],a:0,e:"Combined correction = −0.0673 d² metres (d in km). For d=1, −0.0673 m."},
+{s:"surveying",q:"The correction for slope in chaining is always:",o:["Positive","Negative","Zero","Either positive or negative"],a:1,e:"Measured slope length is always longer than horizontal length, so slope correction is subtractive (negative)."},
+{s:"surveying",q:"Contours of different elevations:",o:["Always cross each other","Never cross except at an overhanging cliff","Always meet at a point","Are always parallel"],a:1,e:"Contours never cross in normal terrain; the exception is an overhanging cliff or cave where they can cross."},
+{s:"surveying",q:"Simpson's rule for area requires the number of ordinates to be:",o:["Even","Odd","Any number","Multiple of 3 only"],a:1,e:"Simpson's rule needs an even number of divisions, i.e. an odd number of ordinates."},
+{s:"surveying",q:"A staff reading taken at a point after the instrument is shifted but before a new backsight is:",o:["Back sight","Fore sight","Intermediate sight","Change point reading only"],a:1,e:"The last reading from an instrument setup is the Fore Sight (FS) at the change point."},
+{s:"estimation",q:"Dry volume of concrete is taken as how many times the wet volume?",o:["1.30","1.54","1.25","2.00"],a:1,e:"Dry volume = 1.54 × wet volume, accounting for voids in aggregates and shrinkage."},
+{s:"estimation",q:"Weight per metre of a 12 mm diameter steel bar is approximately:",o:["0.62 kg/m","0.89 kg/m","1.58 kg/m","0.40 kg/m"],a:1,e:"W = D²/162 = 144/162 = 0.889 kg/m."},
+{s:"estimation",q:"Number of standard bricks required for 1 m³ of brickwork is approximately:",o:["400","450","500","550"],a:2,e:"Brick with mortar = 0.20×0.10×0.10 = 0.002 m³. 1/0.002 = 500 bricks per m³."},
+{s:"estimation",q:"One bag of cement weighs 50 kg and its volume is approximately:",o:["0.050 m³","0.035 m³","0.025 m³","0.100 m³"],a:1,e:"50/1440 = 0.0347 ≈ 0.035 m³ per bag."},
+{s:"estimation",q:"In a BOQ in Nepal, VAT is generally applied at:",o:["5%","10%","13%","15%"],a:2,e:"VAT in Nepal is 13%, applied after subtotal and contingency as per the estimate format."},
+{s:"estimation",q:"The unit of measurement for plastering in an estimate is generally:",o:["m³","m²","Running metre","Numbers"],a:1,e:"Plaster is measured in square metres (area × specified thickness in the item description)."},
+{s:"building",q:"Damp Proof Course (DPC) is provided at:",o:["Roof level","Plinth level","Lintel level","Floor level only"],a:1,e:"DPC is laid at plinth level to stop moisture rising from the ground into walls by capillary action."},
+{s:"building",q:"The standard size of a brick (modular, without mortar) most commonly used in PSC exams is:",o:["230 × 110 × 70 mm","190 × 90 × 90 mm","200 × 100 × 100 mm","250 × 120 × 60 mm"],a:1,e:"Modular brick = 19 × 9 × 9 cm; with 10 mm mortar joint it becomes 20 × 10 × 10 cm."},
+{s:"building",q:"For a comfortable residential stair, a common rule is:",o:["2R + T = 400 mm","2R + T = 600–640 mm","R + T = 300 mm","R × T = 100 cm²"],a:1,e:"2×Riser + Tread should be 600–640 mm (about one human step length)."},
+{s:"building",q:"King post truss is suitable for spans of about:",o:["Up to 3 m","5–8 m","15–20 m","More than 30 m"],a:1,e:"King post truss suits 5–8 m spans; queen post for 8–12 m; larger spans use steel trusses."},
+{s:"building",q:"The function of a lintel is to:",o:["Support the foundation","Carry wall load over an opening","Prevent dampness","Support the roof slab directly"],a:1,e:"A lintel transfers the load above a door/window opening to the sides."},
+{s:"building",q:"First-class bricks should not absorb water more than about ___ of their dry weight in 24 hours.",o:["5%","10%","20%","35%"],a:2,e:"First-class brick water absorption limit is commonly taken as 20% (many keys use 15–20%)."},
+{s:"hydraulics",q:"Manning's roughness coefficient n for a smooth finished concrete channel is about:",o:["0.030","0.013–0.015","0.050","0.100"],a:1,e:"Finished concrete n ≈ 0.011–0.015; earth channels ≈ 0.022–0.030; natural streams higher."},
+{s:"hydraulics",q:"Flow is supercritical when Froude number is:",o:["Less than 1","Equal to 1","Greater than 1","Equal to 0"],a:2,e:"Fr > 1 = supercritical (shooting flow), Fr = 1 critical, Fr < 1 subcritical."},
+{s:"hydraulics",q:"Bernoulli's equation is based on conservation of:",o:["Mass","Momentum","Energy","Force"],a:2,e:"Bernoulli = energy conservation along a streamline: pressure + velocity + datum head = constant."},
+{s:"hydraulics",q:"A V-notch weir is preferred over a rectangular weir for:",o:["Very large discharge","Small and variable discharge","Sediment-laden flow","Tidal flow"],a:1,e:"Q ∝ H^(5/2) makes the V-notch very sensitive and accurate at low flows."},
+{s:"hydraulics",q:"Hydraulic radius R is defined as:",o:["A × P","A / P","P / A","A / depth"],a:1,e:"R = cross-sectional area / wetted perimeter."},
+{s:"hydraulics",q:"In the rational formula Q = CIA/360, the factor 360 applies when I is in ___ and A in hectares.",o:["cm/hr","mm/hr","m/hr","mm/day"],a:1,e:"Q (m³/s) = C·I(mm/hr)·A(ha)/360."},
+{s:"som",q:"Young's modulus of steel is approximately:",o:["20 GPa","200 GPa","25 GPa","2000 GPa"],a:1,e:"E for steel = 2×10⁵ MPa = 200 GPa, a universal exam value."},
+{s:"som",q:"For a rectangular section, maximum shear stress is how many times the average shear stress?",o:["1.0","1.25","1.5","2.0"],a:2,e:"τmax = 1.5 × τavg for rectangular sections, occurring at the neutral axis."},
+{s:"som",q:"Moment of inertia of a circle about a diametrical axis is:",o:["πD⁴/32","πD⁴/64","πD³/32","πR⁴/2"],a:1,e:"I = πD⁴/64. Polar moment J = πD⁴/32 = 2I."},
+{s:"som",q:"A column with both ends fixed has effective length factor K equal to:",o:["1.0","2.0","0.5","0.7"],a:2,e:"Both ends fixed: Le = 0.5L (theoretical). Both pinned: 1.0L; one fixed one free: 2.0L."},
+{s:"som",q:"Deflection at the centre of a simply supported beam with central point load P is:",o:["PL³/3EI","PL³/48EI","PL³/8EI","5PL³/384EI"],a:1,e:"δ = PL³/(48EI) for SSB central load. PL³/3EI is for a cantilever end load."},
+{s:"som",q:"Poisson's ratio for steel is approximately:",o:["0.10","0.30","0.50","0.05"],a:1,e:"Steel ν ≈ 0.30; concrete ≈ 0.15–0.20; rubber ≈ 0.50."},
+{s:"rcc",q:"As per IS 456, Ec for M25 concrete is:",o:["25,000 MPa","22,360 MPa","20,000 MPa","30,000 MPa"],a:0,e:"Ec = 5000√fck = 5000×5 = 25,000 MPa."},
+{s:"rcc",q:"The limiting moment of resistance factor (0.138 fck b d²) corresponds to which steel grade?",o:["Fe250","Fe415","Fe500","Fe550"],a:1,e:"Fe415 → 0.138; Fe250 → 0.149; Fe500 → 0.133."},
+{s:"rcc",q:"Minimum tension reinforcement in a slab using HYSD bars is:",o:["0.15% of gross area","0.12% of gross area","0.85% of gross area","0.04% of gross area"],a:1,e:"IS 456: slab min steel = 0.12% for HYSD/Fe415, 0.15% for mild steel."},
+{s:"rcc",q:"Development length increases when:",o:["Bond stress increases","Bar diameter increases","Concrete grade increases","Bar is in compression with higher bond"],a:1,e:"Ld = φσs/(4τbd) — Ld is directly proportional to bar diameter φ."},
+{s:"rcc",q:"Basic span-to-effective-depth ratio for a continuous beam (up to 10 m span) is:",o:["7","20","26","32"],a:2,e:"Cantilever 7, simply supported 20, continuous 26 (IS 456 Cl. 23.2.1)."},
+{s:"rcc",q:"Minimum percentage of longitudinal steel in a column is:",o:["0.4%","0.8%","1.0%","6.0%"],a:1,e:"Column steel: minimum 0.8%, maximum 6% (practically limited to 4% at laps)."},
+{s:"soil",q:"If void ratio e = 0.5, porosity n is:",o:["50%","33.3%","25%","66.7%"],a:1,e:"n = e/(1+e) = 0.5/1.5 = 0.333 = 33.3%."},
+{s:"soil",q:"For φ = 30°, Rankine's active earth pressure coefficient Ka is:",o:["3","1","1/3","1/2"],a:2,e:"Ka = (1−sin30°)/(1+sin30°) = 0.5/1.5 = 1/3."},
+{s:"soil",q:"Plasticity Index is defined as:",o:["LL + PL","LL − PL","PL − SL","LL − SL"],a:1,e:"PI = Liquid Limit − Plastic Limit."},
+{s:"soil",q:"Darcy's law is valid for:",o:["Turbulent flow","Laminar flow through soil","Flow in open channels","Flow in pipes only"],a:1,e:"Darcy assumed laminar flow through saturated soil — v = k·i."},
+{s:"soil",q:"In a standard Proctor test, the rammer weight and drop are:",o:["4.89 kg, 450 mm","2.6 kg, 310 mm","2.6 kg, 450 mm","10 kg, 300 mm"],a:1,e:"Standard Proctor: 2.6 kg rammer, 310 mm drop, 3 layers × 25 blows. Modified: 4.89 kg / 450 mm."},
+{s:"soil",q:"For pure clay (φ = 0), Terzaghi's Nc is approximately:",o:["1.0","5.7","9.0","17.7"],a:1,e:"Terzaghi for φ=0: Nc = 5.7, Nq = 1.0, Nγ = 0."},
+{s:"transport",q:"Reaction time assumed for stopping sight distance (IRC) is:",o:["1.0 s","2.5 s","3.5 s","5.0 s"],a:1,e:"IRC takes total reaction time t = 2.5 seconds for SSD."},
+{s:"transport",q:"Maximum super-elevation for plain terrain roads (IRC) is:",o:["4%","7%","10%","15%"],a:1,e:"emax = 7% in plain/rolling terrain, 10% in hilly terrain (where snow/frost not a factor)."},
+{s:"transport",q:"Width of a single-lane carriageway as per IRC is:",o:["3.0 m","3.5 m","3.75 m","7.0 m"],a:2,e:"Single lane = 3.75 m; two-lane without raised kerb = 7.0 m; per lane with kerb ≈ 3.5 m."},
+{s:"transport",q:"Camber recommended for a bituminous (high-type) pavement is about:",o:["1 in 25","1 in 50","1 in 100","1 in 10"],a:1,e:"Bituminous surface camber ≈ 1 in 50 (2%); cement concrete 1 in 60–72; earth road 1 in 25–33."},
+{s:"transport",q:"Intermediate sight distance is equal to:",o:["SSD","2 × SSD","0.5 × SSD","3 × SSD"],a:1,e:"ISD = 2 × SSD, provided where overtaking sight distance cannot be given."},
+{s:"transport",q:"Ruling gradient for roads in plain terrain (IRC) is:",o:["1 in 10","1 in 20","1 in 30","1 in 50"],a:2,e:"Plain ruling gradient = 1 in 30; hilly ruling = 1 in 20."},
+{s:"irrigation",q:"If base period B = 100 days and delta Δ = 1.0 m, duty D is:",o:["864 ha/cumec","100 ha/cumec","8.64 ha/cumec","8640 ha/cumec"],a:0,e:"D = 8.64×B/Δ = 8.64×100/1.0 = 864 ha/cumec."},
+{s:"irrigation",q:"Kennedy's critical velocity formula is V₀ =",o:["0.55 m D^0.64","C√(RS)","(1/n)R^(2/3)S^(1/2)","4.75√Q"],a:0,e:"Kennedy: V₀ = 0.55·m·D^0.64, where m is the critical velocity ratio."},
+{s:"irrigation",q:"Lacey's regime perimeter is approximately:",o:["2.67√Q","4.75√Q","6.0√Q","1.76√Q"],a:1,e:"Regime wetted perimeter P ≈ 4.75√Q (Q in cumec, P in metres)."},
+{s:"irrigation",q:"The relationship D = 8.64 B/Δ assumes duty in ha/cumec, B in days and Δ in:",o:["cm","mm","metres","feet"],a:2,e:"Δ must be in metres for the 8.64 constant."},
+{s:"irrigation",q:"Kor period for rice is typically about:",o:["7 days","14 days","19 days","30 days"],a:1,e:"Kor period: rice ≈ 14 days with Kor depth ≈ 19 cm; wheat ≈ 28 days, depth ≈ 13.5 cm (classic values)."},
+{s:"irrigation",q:"Lining of a canal mainly helps to:",o:["Increase velocity only","Reduce seepage loss","Increase duty of water at head only","Remove silt"],a:1,e:"Lining's primary benefit is reducing seepage/percolation losses and improving conveyance efficiency."},
+{s:"water",q:"Maximum daily demand is generally taken as how many times the average daily demand?",o:["1.2","1.5","1.8","2.7"],a:2,e:"Maximum daily demand = 1.8 × average daily demand; peak hourly ≈ 2.7 × average (for small towns, textbook values)."},
+{s:"water",q:"Which population forecast method gives the highest estimate?",o:["Arithmetic increase","Incremental increase","Geometric increase","Decreasing growth method"],a:2,e:"Geometric increase assumes a constant percentage growth and usually gives the highest forecast."},
+{s:"water",q:"The pH range for drinking water as per WHO / Nepal NDWQS guideline is:",o:["5.0–6.0","6.5–8.5","7.0–10.0","4.5–5.5"],a:1,e:"Drinking water pH should be 6.5–8.5."},
+{s:"water",q:"Domestic sewage is composed of about:",o:["50% water, 50% solids","90% water, 10% solids","99.9% water, 0.1% solids","80% water, 20% solids"],a:2,e:"Sewage is about 99.9% water and only 0.1% solids, yet needs treatment due to pathogens and BOD."},
+{s:"water",q:"Hazen-Williams coefficient C for new cast iron pipes is about:",o:["60","90","130","200"],a:2,e:"C ≈ 130 for new CI pipes; it drops to ~100 or less as pipes age and tuberculate."},
+{s:"water",q:"Kuichling's formula is used to estimate:",o:["Population","Fire demand","Pipe diameter","Septic tank size"],a:1,e:"Fire demand Q = 3182√P litres/min (P = population in thousands) — Kuichling's formula."}
+];
+const SYLLABUS=[
+["Surveying","High","Levelling checks, chain/compass, theodolite, contours, curves, area & volume"],
+["Estimation & Costing","Very High","BOQ, rate analysis, material quantities, earthwork, district rates, VAT & contingency"],
+["Building Construction","High","Materials, foundation, masonry, stair, roof, NBC & bye-laws"],
+["Hydraulics & Hydrology","High","Manning, Bernoulli, weirs, orifice, rainfall-runoff, hydrostatics"],
+["Strength of Materials","Medium-High","Stress-strain, bending, shear, torsion, columns, deflection"],
+["RCC & Steel","Very High","IS 456 LSM, beams/slabs/columns, development length, detailing"],
+["Soil & Foundation","High","Index properties, compaction, bearing capacity, earth pressure, consolidation"],
+["Transportation","Medium","Highway geometry, SSD, super-elevation, pavement, traffic signs (Nepal road context)"],
+["Irrigation","Medium-High","Duty-delta, Kennedy, Lacey, canal design, CD works"],
+["Water Supply & Sanitation","Medium","Demand, population forecast, treatment, distribution, sewerage, NDWQS"]
+];
+</script>
+<script>
+let activeSubject='all', showOnlyBookmarked=false;
+const bookmarks=new Set();
+let sessionAttempted=0, sessionCorrect=0;
+const subjName=id=> (SUBJECTS.find(s=>s.id===id)||{}).name||id;
+const subjIcon=id=> (SUBJECTS.find(s=>s.id===id)||{}).icon||'📘';
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.remove('hidden');setTimeout(()=>t.classList.add('hidden'),2200)}
+function go(id){document.getElementById('sec-'+id).scrollIntoView({behavior:'smooth',block:'start'});document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id))}
+document.querySelectorAll('[data-nav]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.nav)));
+
+// Daily formula (rotates by day of year)
+(function(){const day=Math.floor((Date.now()-new Date(new Date().getFullYear(),0,0))/86400000);const f=FORMULAS[day%FORMULAS.length];document.getElementById('dailyFormula').textContent=f.f;document.getElementById('dailyText').textContent=f.t+' — '+subjName(f.s)+'. '+f.tip;})();
+
+// Subjects grid
+document.getElementById('subjectGrid').innerHTML=SUBJECTS.map(s=>{
+ const fc=FORMULAS.filter(f=>f.s===s.id).length, qc=MCQS.filter(q=>q.s===s.id).length;
+ return `<button class="subj" onclick="pickSubject('${s.id}')"><div class="icon">${s.icon}</div><h3>${s.name}</h3><p>${s.desc}</p><div class="subj-meta"><span class="pill blue">∑ ${fc} formulas</span><span class="pill red">${qc} MCQs</span><span class="pill">Practice →</span></div></button>`}).join('');
+function pickSubject(id){activeSubject=id;renderChips();renderFormulas();document.getElementById('pSubject').value=id;go('formulas');toast(subjName(id)+' — formulas filtered. Scroll down for practice in this subject.')}
+
+// Formula chips + render
+function renderChips(){document.getElementById('formulaChips').innerHTML=`<button class="chip ${activeSubject==='all'?'active':''}" onclick="setSubject('all')">All Subjects</button>`+SUBJECTS.map(s=>`<button class="chip ${activeSubject===s.id?'active':''}" onclick="setSubject('${s.id}')">${s.icon} ${s.name}</button>`).join('')}
+function setSubject(id){activeSubject=id;showOnlyBookmarked=false;renderChips();renderFormulas()}
+function showBookmarked(){showOnlyBookmarked=true;renderFormulas();go('formulas');if(bookmarks.size===0)toast('No bookmarks yet — tap ☆ on any formula card.')}
+function toggleBookmark(idx,btn){if(bookmarks.has(idx)){bookmarks.delete(idx);btn.textContent='☆'}else{bookmarks.add(idx);btn.textContent='★';toast('Bookmarked ★ Find it anytime with “Show bookmarked only”.')}document.getElementById('statBookmarks').textContent=bookmarks.size;if(showOnlyBookmarked)renderFormulas()}
+function renderFormulas(){
+ const q=(document.getElementById('formulaSearch').value||'').toLowerCase().trim();
+ let list=FORMULAS.map((f,i)=>({...f,idx:i})).filter(f=>(activeSubject==='all'||f.s===activeSubject)&&(!showOnlyBookmarked||bookmarks.has(f.idx))&&(!q||(f.t+' '+f.f+' '+f.v+' '+subjName(f.s)).toLowerCase().includes(q)));
+ document.getElementById('formulaCount').textContent=list.length+' formula'+(list.length!==1?'s':'')+' shown'+(showOnlyBookmarked?' (bookmarked only)':'')+(q?' for “'+q+'”':'');
+ document.getElementById('formulaGrid').innerHTML=list.length?list.map(f=>`<article class="fcard"><div class="fcard-top"><div><span class="pill blue">${subjIcon(f.s)} ${subjName(f.s)}</span><h3 style="margin-top:8px">${f.t}</h3></div><button class="bookmark" aria-label="Bookmark formula" onclick="toggleBookmark(${f.idx},this)">${bookmarks.has(f.idx)?'★':'☆'}</button></div><div class="formula-box">${f.f}</div><p><b>Symbols:</b> ${f.v}</p><div class="example"><b>✔ Solved example:</b> ${f.e}</div><p style="margin-top:8px"><b>Exam tip:</b> ${f.tip}</p></article>`).join(''):`<div class="fcard"><h3>No formula found</h3><p>Try a shorter word — “duty”, “bending”, “cement”, “slope” — or choose All Subjects.</p></div>`;
+}
+renderChips();renderFormulas();
+
+// Syllabus table
+document.getElementById('syllabusTable').innerHTML=`<div class="syll-row head"><div>Subject</div><div>Weight in papers*</div><div>What PSC asks most</div></div>`+SYLLABUS.map(r=>`<div class="syll-row"><div><b>${r[0]}</b></div><div><span class="pill ${r[1].includes('Very')?'red':'blue'}">${r[1]}</span></div><div style="color:var(--muted)">${r[2]}</div></div>`).join('')+`<div style="padding:10px 14px;font-size:12.5px;color:var(--muted)">*Weight is a study-priority guide from past-paper patterns, not an official PSC marking scheme.</div>`;
+
+// Quiz engine
+const pSel=document.getElementById('pSubject');pSel.innerHTML=`<option value="all">All Subjects (Mixed)</option>`+SUBJECTS.map(s=>`<option value="${s.id}">${s.icon} ${s.name}</option>`).join('');
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let quiz=null, timerInt=null;
+function startQuiz(mode){
+ let pool= mode==='mock'? shuffle(MCQS).slice(0,25) : shuffle(MCQS.filter(q=>pSel.value==='all'||q.s===pSel.value));
+ if(mode==='practice'){const n=parseInt(document.getElementById('pCount').value);pool=pool.slice(0,n)}
+ if(!pool.length){toast('No questions in this subject yet.');return}
+ quiz={mode,qs:pool,i:0,score:0,answers:[],timeLeft: mode==='mock'?30*60:null,locked:false};
+ document.getElementById(mode==='practice'?'practiceSetup':'mockSetup').classList.add('hidden');
+ const area=document.getElementById(mode==='practice'?'practiceArea':'mockArea');area.classList.remove('hidden');
+ if(quiz.timeLeft!==null){clearInterval(timerInt);timerInt=setInterval(()=>{quiz.timeLeft--;renderQuiz();if(quiz.timeLeft<=0){clearInterval(timerInt);finishQuiz(true)}},1000)}
+ renderQuiz();area.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function renderQuiz(){
+ if(!quiz)return;const area=document.getElementById(quiz.mode==='practice'?'practiceArea':'mockArea');const q=quiz.qs[quiz.i];const pct=Math.round(quiz.i/quiz.qs.length*100);
+ const timerHtml=quiz.timeLeft!==null?`<span class="timer">⏱ ${String(Math.floor(quiz.timeLeft/60)).padStart(2,'0')}:${String(quiz.timeLeft%60).padStart(2,'0')}</span>`:'';
+ let opts=q.o.map((o,oi)=>{
+   let cls='opt',dis='';
+   if(quiz.mode==='practice'&&quiz.locked){dis='disabled';if(oi===q.a)cls+=' correct';else if(quiz.answers[quiz.i]===oi)cls+=' wrong'}
+   else if(quiz.answers[quiz.i]===oi){cls+='';}
+   const sel=quiz.answers[quiz.i]===oi?' style="border-color:var(--blue);background:var(--surface2)"':'';
+   return `<button class="${cls}" ${dis} ${sel} onclick="answer(${oi})"><b>${'ABCD'[oi]}.</b> ${o}</button>`}).join('');
+ const explain=(quiz.mode==='practice'&&quiz.locked)?`<div class="explain"><b>${quiz.answers[quiz.i]===q.a?'✅ Correct!':'❌ Correct answer: '+'ABCD'[q.a]}</b><br>${q.e}</div>`:'';
+ const isLast=quiz.i===quiz.qs.length-1;
+ const nextBtn=quiz.mode==='practice'?(quiz.locked?`<button class="btn btn-blue" style="margin-top:14px" onclick="nextQ()">${isLast?'See Result →':'Next Question →'}</button>`:''):`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">${quiz.i>0?`<button class="btn btn-outline" onclick="quiz.i--;renderQuiz()">← Previous</button>`:''}${!isLast?`<button class="btn btn-blue" onclick="nextQ()">Next →</button>`:`<button class="btn btn-crimson" onclick="finishQuiz(false)">Submit Mock Test ✓</button>`}</div>`;
+ area.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span class="pill blue">${subjIcon(q.s)} ${subjName(q.s)}</span><span style="font-weight:800">Question ${quiz.i+1} / ${quiz.qs.length}</span>${timerHtml}<span class="pill">Score so far: ${quiz.score}</span></div><div class="progress"><i style="width:${pct}%"></i></div><h3 style="font-family:Hind;font-size:20px;letter-spacing:0;line-height:1.4">${q.q}</h3><div style="margin-top:10px">${opts}</div>${explain}${nextBtn}<div style="margin-top:12px"><button class="btn btn-outline" onclick="quitQuiz()">✕ Quit ${quiz.mode==='mock'?'mock':'practice'}</button></div>`;
+}
+function answer(oi){
+ if(!quiz||quiz.locked&&quiz.mode==='practice')return;const q=quiz.qs[quiz.i];quiz.answers[quiz.i]=oi;
+ if(quiz.mode==='practice'){quiz.locked=true;const correct=oi===q.a;if(correct)quiz.score++;sessionAttempted++;if(correct)sessionCorrect++;updateSessionStats()}
+ renderQuiz();
+}
+function nextQ(){if(quiz.i<quiz.qs.length-1){quiz.i++;quiz.locked=false;renderQuiz()}else finishQuiz(false)}
+function quitQuiz(){if(timerInt)clearInterval(timerInt);const mode=quiz.mode;quiz=null;document.getElementById(mode==='practice'?'practiceArea':'mockArea').classList.add('hidden');document.getElementById(mode==='practice'?'practiceSetup':'mockSetup').classList.remove('hidden')}
+function updateSessionStats(){document.getElementById('statAttempted').textContent=sessionAttempted;document.getElementById('statAccuracy').textContent=sessionAttempted?Math.round(sessionCorrect/sessionAttempted*100)+'%':'—'}
+function finishQuiz(auto){
+ if(!quiz)return;if(timerInt)clearInterval(timerInt);const mode=quiz.mode;
+ if(mode==='mock'){quiz.score=quiz.qs.reduce((acc,q,i)=>acc+(quiz.answers[i]===q.a?1:0),0);const wrong=quiz.qs.reduce((acc,q,i)=>acc+(quiz.answers[i]!==undefined&&quiz.answers[i]!==q.a?1:0),0);quiz.neg=(wrong*0.2).toFixed(1)}
+ const total=quiz.qs.length,score=quiz.score,pct=Math.round(score/total*100);
+ const bySubj={};quiz.qs.forEach((q,i)=>{bySubj[q.s]=bySubj[q.s]||{c:0,t:0};bySubj[q.s].t++;if(quiz.answers[i]===q.a)bySubj[q.s].c++});
+ const weak=Object.entries(bySubj).sort((a,b)=>(a[1].c/a[1].t)-(b[1].c/b[1].t))[0];
+ const review=quiz.qs.map((q,i)=>`<div class="explain" style="margin-top:8px"><b>Q${i+1}. ${q.q}</b><br>Your answer: ${quiz.answers[i]===undefined?'— not attempted —':'ABCD'[quiz.answers[i]]+'. '+q.o[quiz.answers[i]]} ${quiz.answers[i]===q.a?'✅':'❌'}<br><span style="color:var(--muted)">Correct: <b>${'ABCD'[q.a]}. ${q.o[q.a]}</b> — ${q.e}</span></div>`).join('');
+ const area=document.getElementById(mode==='practice'?'practiceArea':'mockArea');
+ area.innerHTML=`<div class="score-big">${score}<span style="font-size:24px;color:var(--muted)"> / ${total}</span></div><p style="text-align:center;font-weight:800;font-size:18px">${pct>=80?'🏆 Excellent — exam ready level!':pct>=60?'🎉 Good! Keep revising weak topics.':pct>=40?'💪 Fair — go back to the formula bank for this subject.':'📚 Keep going — start with formulas, then retry.'}</p>${mode==='mock'?`<p style="text-align:center;color:var(--muted)">Wrong answers: ${quiz.qs.filter((q,i)=>quiz.answers[i]!==undefined&&quiz.answers[i]!==q.a).length} • Negative marking (−20%): −${quiz.neg} • <b>Net score: ${(score-parseFloat(quiz.neg)).toFixed(1)} / ${total}</b>${auto?' • ⏰ Time expired — auto-submitted':''}</p>`:''}<p style="text-align:center;color:var(--muted)">Weakest subject in this test: <b>${subjName(weak[0])}</b> (${weak[1].c}/${weak[1].t}) — <a href="#sec-formulas" onclick="pickSubject('${weak[0]}');return false;">revise its formulas →</a></p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0"><button class="btn btn-blue" onclick="startQuiz('${mode}')">↻ Try Again</button><button class="btn btn-outline" onclick="quitQuiz()">Back to Setup</button></div><h3 style="font-size:19px;margin-top:18px">Full review — every answer explained</h3>${review}`;
+ quiz=null;window.scrollTo({top:area.offsetTop-80,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
