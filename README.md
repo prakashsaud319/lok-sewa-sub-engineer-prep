@@ -10,11 +10,11 @@ A study app for Nepali students preparing for the **Lok Sewa (Public Service Com
 Surveying · Estimation & Costing · Building Construction · Hydraulics · Strength of Materials · RCC Structures · Soil Mechanics · Transportation Engineering · Irrigation Engineering · Water Supply & Sanitation
 
 ### Practice MCQs
-- **60 multiple-choice questions** (6 per subject), written against the PSC sub-engineer syllabus
+- **120 multiple-choice questions** (12 per subject), written against the PSC sub-engineer syllabus
 - Instant answer checking with explanations, and a running score
 
 ### Formula & Equation Bank
-- **64 core formulas** covering the most-repeated PSC exam patterns
+- **84 core formulas** covering the most-repeated PSC exam patterns
 - Each formula includes: symbols explained, a **solved example**, and an **exam tip**
 - Searchable, with bookmarking and a rotating **Formula of the Day**
 - Values from standard textbooks and codes (IS 456, IRC)
