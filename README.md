@@ -46,5 +46,5 @@ The questions and formulas are written fresh from the syllabus and standard refe
 
 Prakash Saud — architecture undergraduate with a technical civil engineering background (+2 Technical Stream, Civil Engineering), and OJT experience in surveying, estimation and site supervision.
 
-- Portfolio: https://prakash-saud-portfolio.vercel.app/
-- LinkedIn: https://linkedin.com/in/prakash-saud-93a282420
+- Portfolio: https://www.saudprakash.com.np/
+- LinkedIn: https://linkedin.com/in/prakashsaud
